@@ -1,4 +1,4 @@
-# adagasolutions-lu
+# Adaga solutions
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Adaga solutions is a Luxembourg-based full‑stack and AI development studio that builds production‑ready web applications and monetized data APIs. The company operates real‑world SaaS multi‑tenant systems, real‑time dispatch, Stripe LIVE payments, and over 11 APIs on Apify, with RAG‑powered document retrieval handling thousands of documents. Its services are used by clients in Luxembourg, France, Belgium and Portugal, focusing on robust, scalable solutions rather than demos.
+Adaga solutions is a Luxembourg‑based AI and web development agency offering custom, production‑ready applications, data APIs, and intelligent agents. It delivers SaaS multi‑tenant platforms, real‑time dispatch systems, Stripe live payments integration, and a suite of AI‑powered data extraction tools such as SEO audits, web scraping, and document retrieval. Clients across Luxembourg, France, Belgium, and Portugal rely on its robust, scalable solutions for real‑world deployments, emphasizing performance, security, and ongoing technical support.
 
 **Areas:** Company · Full-stack Development · Artificial Intelligence · Software-as-a-Service · Luxembourg
 
-## adagasolutions-lu on APIs.io
+## Adaga solutions on APIs.io
 
-Everything profiled for adagasolutions-lu is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/adagasolutions-lu/](https://apis.io/providers/adagasolutions-lu/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Adaga solutions is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/adagasolutions-lu/](https://apis.io/providers/adagasolutions-lu/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (1)
 
@@ -86,17 +86,30 @@ Model Context Protocol servers that expose the API to agents.
 
 - [adagasolutions-lu-mcp.yml](https://apis.io/servers/adagasolutions-lu/adagasolutions-lu-mcp-yml/)
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Adaga solutions Agentic Access](https://apis.io/agentic-access/adagasolutions-lu/adagasolutions-lu-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Adaga solutions API Rules](https://apis.io/rules/adagasolutions-lu/adagasolutions-lu-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [adagasolutions-lu Domain Security](https://apis.io/security/adagasolutions-lu/adagasolutions-lu-domain-security/)
+- [Adaga solutions Authentication](https://apis.io/security/adagasolutions-lu/adagasolutions-lu-authentication/)
+- [Adaga solutions Domain Security](https://apis.io/security/adagasolutions-lu/adagasolutions-lu-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [adagasolutions-lu Plans Pricing](https://apis.io/plans/adagasolutions-lu/adagasolutions-lu-plans-pricing/)
+- [Adaga solutions Plans Pricing](https://apis.io/plans/adagasolutions-lu/adagasolutions-lu-plans-pricing/)
 
 ## Where to find this API
 
@@ -104,11 +117,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://adagasolutions.lu/)
 - [Documentation](https://adagasolutions.lu/apis/)
+- [Getting started](https://adagasolutions.lu/toolbox/)
+- [API reference](https://docs.apify.com:443/)
+- [Support](https://adagasolutions.lu/support/)
 - [GitHub](https://github.com/jeffreyturov-dev)
 
 ## API Evangelist rating
 
-**Kin Score 12.9** — emerging · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 12.9** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -148,6 +164,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
@@ -157,7 +174,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for adagasolutions-lu: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Adaga solutions: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
