@@ -74,11 +74,17 @@ Everything profiled for Adaga solutions is published on APIs.io rather than in t
 
 ### APIs (1)
 
-- [Adaga Solutions API](https://apis.io/apis/adagasolutions-lu/adaga-solutions-api/) — API offering AI-powered data extraction tools such as local presence audit, Google Maps scraper, TikTok, Instagram, YouTube scrapers, etc.
+- [Adaga solutions MCP API](https://apis.io/apis/adagasolutions-lu/adagasolutions-lu-mcp-api/) — Model Context Protocol discovery and tool execution
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Adagasolutions Lu Webhooks](https://apis.io/asyncapis/adagasolutions-lu/adagasolutions-lu-webhooks/)
 
 #### MCP servers (1)
 
@@ -92,6 +98,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Adaga solutions Agentic Access](https://apis.io/agentic-access/adagasolutions-lu/adagasolutions-lu-agentic-access/)
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [InitializeRequest](https://apis.io/schemas/adagasolutions-lu/adagasolutions-lu-initialize-request/)
+- [JsonRpcResponse](https://apis.io/schemas/adagasolutions-lu/adagasolutions-lu-json-rpc-response/)
+- [RunCancellationRequest](https://apis.io/schemas/adagasolutions-lu/adagasolutions-lu-run-cancellation-request/)
+- [RunCancellationResponse](https://apis.io/schemas/adagasolutions-lu/adagasolutions-lu-run-cancellation-response/)
+- [ServiceInfo](https://apis.io/schemas/adagasolutions-lu/adagasolutions-lu-service-info/)
+- [ToolsCallRequest](https://apis.io/schemas/adagasolutions-lu/adagasolutions-lu-tools-call-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Adagasolutions Lu Context](https://apis.io/jsonld/adagasolutions-lu/adagasolutions-lu-context/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -104,6 +127,12 @@ Authentication, trust centre, and vulnerability disclosure.
 
 - [Adaga solutions Authentication](https://apis.io/security/adagasolutions-lu/adagasolutions-lu-authentication/)
 - [Adaga solutions Domain Security](https://apis.io/security/adagasolutions-lu/adagasolutions-lu-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Adaga solutions Scopes](https://apis.io/scopes/adagasolutions-lu/adagasolutions-lu-scopes/)
 
 #### Plans and pricing (1)
 
